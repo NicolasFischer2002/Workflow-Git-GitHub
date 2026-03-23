@@ -152,11 +152,13 @@ git commit -m "Initial commit" # cria o primeiro snapshot do projeto
 git branch -M main # renomeia a branch atual para main
 ```
 
-### 8) Criar o repositório no GitHub e enviar
+### 8) Criar o repositório no GitHub e enviar (Pode ser necessário fazer login)
 
 ```bash
 gh repo create meu-projeto --public --source=. --remote=origin --push # cria o repo no GitHub, configura origin e faz push
 ```
+
+- Necessário ter o CLI do GitHub instalado
 
 **Esse comando substitui:**
 - criar o repositório manualmente no site
@@ -167,6 +169,24 @@ gh repo create meu-projeto --public --source=. --remote=origin --push # cria o r
 - criar o repositório remoto vazio
 - manter o nome local e remoto alinhados
 - usar `--private` quando o projeto não for público
+
+### 9) Fazer o login
+
+```bash
+gh auth login
+```
+
+- Selecionar opção de login via GitHub
+- SSH
+- Apontar SSH
+- Adicionar o nome da chave SSH definida no GitHub
+- Login with a web browser
+- Efetuar login e confirmações via browser
+- Aguardar alguns segundos
+
+```bash
+gh auth status
+```
 
 ---
 
