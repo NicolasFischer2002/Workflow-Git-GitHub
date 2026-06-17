@@ -124,8 +124,8 @@ git init # cria um repositório Git local na pasta atual
 ### 3) Criar arquivos iniciais
 
 ```bash
-touch README.md # cria o arquivo de documentação inicial
-touch .gitignore # cria o arquivo de exclusão de arquivos desnecessários
+New-Item README.md # cria o arquivo de documentação inicial
+New-Item .gitignore # cria o arquivo de exclusão de arquivos desnecessários
 ```
 
 ### 4) Verificar o estado do repositório
